@@ -1,0 +1,31 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Local credentials and settings
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/
+
+# Downloaded models, generated assets, and experiment output
+.cache/
+models/
+checkpoints/
+outputs/
+runs/
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.log
